@@ -1,0 +1,30 @@
+<!-- public/index.html -->
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PayPal Checkout Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>PayPal Checkout — Demo</h1>
+
+    <section class="product">
+      <div>
+        <h2>Product: Fancy Sticker</h2>
+        <p>Price: <span id="price">2.50</span> USD</p>
+        <label>Quantity: <input id="qty" type="number" min="1" value="1" /></label>
+        <p>Total: <strong id="total">2.50</strong> USD</p>
+      </div>
+    </section>
+
+    <div id="paypal-button-container"></div>
+
+    <div id="message"></div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
